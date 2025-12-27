@@ -1,0 +1,19 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "accordian-pnp-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/accordianPnp/AccordianPnpWebPart.js",
+          "manifest": "./src/webparts/accordianPnp/AccordianPnpWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "AccordianPnpWebPartStrings": "lib/webparts/accordianPnp/loc/{locale}.js",
+    "ControlStrings": "node_modules/@pnp/spfx-controls-react/lib/loc/{locale}.js"
+  }
+}

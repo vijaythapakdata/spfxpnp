@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "spfx-sample-exercise-client-side-solution",
+    "id": "bf7cb917-7b8d-422f-b25b-114d5e040cf0",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.20.0"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "SpfxSampleExercise description"
+      },
+      "longDescription": {
+        "default": "SpfxSampleExercise description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "spfx-sample-exercise Feature",
+        "description": "The feature that activates elements of the spfx-sample-exercise solution.",
+        "id": "380b4d63-9e81-40de-96bb-d45b18765ae0",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/spfx-sample-exercise.sppkg"
+  }
+}
